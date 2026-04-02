@@ -1,4 +1,4 @@
-# Лабораторна робота 2: SPA Vue 3 + Vite
+# Лабораторна робота 3: SPA Vue 3 + Vite
 
 Це Single Page Application, створений за допомогою Vite та Vue 3 (Composition API). У проєкті реалізовано маршрутизацію через Vue Router.
 
